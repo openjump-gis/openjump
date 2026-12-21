@@ -1335,7 +1335,7 @@
           <groupId>io.github.git-commit-id</groupId>
           <artifactId>git-commit-id-maven-plugin</artifactId>
           <!-- version 5+ are java11+ compatible only -->
-          <version>10.0.1</version>
+          <version>10.1.1</version>
           <?m2e ignore?>
           <executions>
             <!-- retrieve git revision information from local repo -->
@@ -1761,7 +1761,7 @@ ${project.artifactId} ${project.version} Changelog
         <dependency>
             <groupId>org.tukaani</groupId>
             <artifactId>xz</artifactId>
-            <version>1.12</version>
+            <version>1.13</version>
         </dependency>
         <dependency>
             <groupId>commons-codec</groupId>
